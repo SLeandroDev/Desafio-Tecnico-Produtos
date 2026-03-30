@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+.vs/
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
